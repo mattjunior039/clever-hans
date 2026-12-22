@@ -32,7 +32,7 @@ The rule was written first: the lowest swap score that still gets 100% on the ex
 
 ## Not tested yet
 
-- Real camera photos. Everything above is pasted photos on drawn backgrounds.
+- The page's camera mode with a real camera. Everything above is pasted photos on drawn backgrounds. A separate test on real photos is in [real-photos.md](real-photos.md).
 - Whether students learn anything. The before and after questions are ready, and nobody has taken them.
 - Slow school Chromebooks.
 

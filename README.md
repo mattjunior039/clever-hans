@@ -29,7 +29,9 @@ With the built-in photos, both AIs get 12 of 12 on the exam. After the backgroun
 
 Across 96 simulated runs, Otto got half or fewer right after the swap in 95. The numbers, the failures and what has not been tested are in [docs/evidence.md](docs/evidence.md).
 
-**Not tested yet:** real camera photos across many objects, slow Chromebooks, and whether students learn from it.
+On 20 randomly picked pairs of real objects, both AIs had a perfect exam in 19. After the swap Otto got half or fewer right in all 20, and Juno did in 9. Every pair is in [docs/real-photos.md](docs/real-photos.md).
+
+**Not tested yet:** the camera mode with a real camera, slow Chromebooks, and whether students learn from it.
 
 ## How it works
 
