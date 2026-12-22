@@ -1,0 +1,28 @@
+{
+  "name": "clever-hans",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Two AIs both score 100%. Students invent the test that shows which one looked at the object.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "model": "node scripts/prepare-model.ts",
+    "build": "node scripts/build.ts",
+    "test": "node --test test/*.test.ts",
+    "e2e": "node test/e2e.ts"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/bowlby-one": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.1",
+    "typescript": "^7.1.2"
+  }
+}
