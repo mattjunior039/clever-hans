@@ -49,7 +49,7 @@ npm run model && npm run build
 
 Then serve the `dist` folder with any static web server. `npm test` checks the lesson rules, and `npm run e2e` runs the whole lesson in Chrome.
 
-The first visit downloads about 37 MB.
+The first visit downloads about 25 MB.
 
 ## Related work
 
